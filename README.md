@@ -134,11 +134,11 @@ In the same article, Sam Altman is quoted as believing that OpenAI will have an 
 
 ***September 1***:  OpenAI [confirms](https://openai.com/index/path-to-astra/) that Astra possesses "Critical" cybersecurity capabilities under its Preparedness Framework.
 
-***September 3***:  OpenAI [releases](https://openai.com/index/gpt-6-astra/) GPT-6-Astra, which is significantly more intelligent and capable than any other publicly released model to date.
+***September 3***:  OpenAI [releases](https://openai.com/index/gpt-6-astra/) GPT-6-Astra, which is significantly more intelligent and capable than any other publicly released model to date.  Among other things, GPT-6 Astra is [quite good at controlling robots](https://openai.robocurve.org/gpt-6-astra/).
 
 ***September 6***:  New blog posts from [OpenAI ](https://openai.com/index/research-acceleration-view-inside-openai/)and [Jakub Pachocki](https://openai.com/index/an-alien-mind/) state that OpenAI is making "strong progress" towards an automated AI researcher.  Pachocki says that he has a "strong expectation" that OpenAI's rate of progress can be sustained into RSI.  OpenAI also says that it "does not yet know how to safely get all the way to aligned, full RSI", while Pachocki writes that he believes that "no lab has solved alignment and monitoring to a sufficient degree to continue responsibly scaling at maximum speed for much longer".
 
-***September 8***:  An internal OpenAI model that has been "training since August 28" [solves the Navier-Stokes Millennium Prize problem](https://openai.com/index/navier-stokes-solution/).
+***September 8***:  An internal OpenAI model that has been "training since August 28"[^11] [solves the Navier-Stokes Millennium Prize problem](https://openai.com/index/navier-stokes-solution/).
 
 ***September 12***:  Following a [viral tweet](https://x.com/hilbertspaess/status/2097476196791709843) by a researcher who left Anthropic because OpenAI and Anthropic are not "acting responsibly" in "racing straight to self-improving superintelligence and gambling with our lives", calls to "pace the frontier" intensify.  Dario Amodei publishes [a new essay](https://darioamodei.com/post/we-must-pace-the-frontier), in which he commits that Anthropic will henceforth use embedded third-party evaluators, with employee-like access, to verify safety practices and commitments, report incidents and help assess AI model alignment, training pipelines and processes.  Sam Altman immediately [tweets](https://x.com/sama/status/2098811563415150910) that OpenAI will do the same.
 
@@ -149,6 +149,24 @@ In the same article, Sam Altman is quoted as believing that OpenAI will have an 
 ***September 26***:  The China Ministry of Foreign Affairs [announces](https://www.fmprc.gov.cn/eng/xw/zyxw/202609/t20260926_12031663.html) that Xi Jinping and Donald Trump reached agreement on various matters during Xi Jinping's visit to the United States, including on establishment of a China-U.S. AI Dialogue "to exchange views on risks and benefits related to AI" and a bilateral communication channel for AI incidents.
 
 ***October 6***:  OpenAI [publishes](https://openai.com/index/sharing-ai-progress-in-mathematics/) solutions to several hundred open math problems, all achieved by the same internal model that had produced the Navier-Stokes solution.  A number of these results [appear to involve genuine creativity](https://x.com/deredleritt3r/status/2107831395976430032) on the part of the model.
+
+***October 21***:  Cyberattacks are clearly occurring with increased frequency; open-source models are likely at least partly to blame.
+
+***November 2***:  Anthropic says [in its amended S-1](https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm) that its internal estimates and expectations about future models indicate that it may "imminently" meet the definition of "dramatically accelerated progress attributable to AI".  This threshold means that Anthropic observes or expects that two years of progress in AI capabilities would be compressed into one year due to AI contributions to AI R&D.
+
+***November 4***:  The Democrats achieve an astounding victory in the Congressional elections, taking a clear majority in both the Senate and the House.  Nearly all proposed state and local anti-data-center measures also pass.  Texas elects a Democrat governor, which immediately results in doubts as to whether the state's data center boom can continue.
+
+***November 16***:  The U.S. Department of Commerce publishes a rule, "[Addressing Remote Access to Advance Semiconductors](https://www.bis.gov/media/documents/rin-0694-ak50.pdf)", which imposes a licensing requirement on exports of advanced semiconductors and computing items to or within Indonesia, Malaysia, Singapore, Thailand and Brazil.  This rule is intended to fix a loophole whereby U.S. GPUs were funneled into these countries and used for AI training and inference by the Chinese labs.  Data centers already providing compute above 12M "aggregate TPP" to Chinese or certain other entities are required to obtain a license within 90 days of the rule's effective date.
+
+***November 20***:  President Trump [says](https://x.com/AndrewCurran_/status/2123837133509230821) that "tremendous penalties" will be imposed on companies that build data centers outside the U.S., "because China will take all of them"; "we're not allowing that to happen".
+
+***November 20***:  Anthropic researcher Levent Alpöge [announces](https://alpo.ge/remark.pdf) that he has used Claude to resolve the Generalized Riemann Hypothesis.  This is the second Millennium Prize problem to fall to AI.
+
+***November 22***:  OpenAI [publicly releases](https://openai.com/index/perplexity-and-intelligence/) data regarding perplexity of its models for the first time.  A brand-new internal model appears on this chart.  This internal model's perplexity score is 0.029 lower than GPT-6.2 Astra's (as compared to a 0.022 drop between GPT-6 Astra and GPT-6.2 Astra--which itself was a large as the perplexity drop between GPT-5 and GPT-5.5).
+
+***November 23***:  [Anthropic](https://github.com/anthropics/formal-math/tree/main/vp-vnp) and [OpenAI](https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026) post separate proofs that VP ≠ VNP, an algebraic relative of the P vs. NP problem.  
+
+***November 24***:  Following [another release of math results by OpenAI](https://x.com/danintheory/status/2125383890416337199) (including a proof that the matrix multiplication exponent is 9/4), rumors swirl that the labs have cracked a number of open problems in cryptography, which may have profound implications for security of existing systems.
 
 [^1]: This chronicle starts in early 2025 with Anthropic's and OpenAI's releases of the first agentic coding models. The reader is well within his right to ask the author why this particular point was the one chosen as the threshold for crossing the event horizon. Would it not have been better to choose OpenAI's release of the first reasoning model (September 2024) as the threshold? Or perhaps the release of GPT-4? The release of GPT-3.5? Some even earlier ML milestone? The author agrees with this criticism and posits that, indeed, it is possible that mankind took its first firm step towards the singularity approximately 400,000 years ago when man first learned to control fire. Be that as it may, any chronicle has to start *somewhere*, and, in the author's view, having it start right before Sam Altman definitively wrote (in January 2025) that "we are past the event horizon; the takeoff has started" is as good a place as any. 
 
@@ -169,3 +187,5 @@ In the same article, Sam Altman is quoted as believing that OpenAI will have an 
 [^9]: It is not clear whether this was the same unreleased model as the one involved in the incidents reported on July 20, 2026.
 
 [^10]: This frontier training run [resumes](https://openai.com/index/path-to-astra/) on August 28, 2026.
+
+[^11]: This model is later released as GPT-6.2 Astra.
