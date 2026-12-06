@@ -166,7 +166,17 @@ In the same article, Sam Altman is quoted as believing that OpenAI will have an 
 
 ***November 23***:  [Anthropic](https://github.com/anthropics/formal-math/tree/main/vp-vnp) and [OpenAI](https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026) post separate proofs that VP ≠ VNP, an algebraic relative of the P vs. NP problem.  
 
-***November 24***:  Following [another release of math results by OpenAI](https://x.com/danintheory/status/2125383890416337199) (including a proof that the matrix multiplication exponent is 9/4), rumors swirl that the labs have cracked a number of open problems in cryptography, which may have profound implications for security of existing systems.
+***November 24***:  [Another release of math results by OpenAI](https://x.com/danintheory/status/2125383890416337199) includes a paper on tensors that [may be the first instance of AI theory-building outside math's "convex hull"](https://x.com/jdlichtman/status/2127576567090188736).
+
+***November 30***:  [Dario Amodei's new essay](https://x.com/DarioAmodei/status/2127395811915145423) states that Anthropic commits to wait for 14 days before applying new frontier models to research aimed at improving capabilities of future models, and also discloses that pretraining of Anthropic's next model is being delayed by at least 6 weeks (from November to January), "primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment".
+
+***December 4***:  Anthropic releases [its own perplexity results](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier), which show that its' models perplexity has likewise begun dropping sharply.
+
+***December 5***:  Anthropic and OpenAI release a [joint statement](https://openai.com/index/joint-statement-recent-advances-cryptography/) on recent advances in cryptography, which states that the two labs separately found weaknesses in some of the cryptography that protects the internet.  These weaknesses "are not an immediate threat to the public".  The labs say that they promptly reported these weaknesses to the U.S. government and have been closely with the U.S. government since then, "including close consultation on what to disclose and when".
+
+***December 6***:  It is [reported](https://x.com/JimVandeHei/status/2129580316679406049) that OpenAI and Anthropic have not cracked encryption, but believe they "plausibly could... if they threw enough compute at it".
+
+***December 6***:  It is [reported](https://x.com/JimVandeHei/status/2129580316679406049) that the NSA has established a "secret regulatory regime" for AI models, which has already "rejected or pulled back several models".
 
 [^1]: This chronicle starts in early 2025 with Anthropic's and OpenAI's releases of the first agentic coding models. The reader is well within his right to ask the author why this particular point was the one chosen as the threshold for crossing the event horizon. Would it not have been better to choose OpenAI's release of the first reasoning model (September 2024) as the threshold? Or perhaps the release of GPT-4? The release of GPT-3.5? Some even earlier ML milestone? The author agrees with this criticism and posits that, indeed, it is possible that mankind took its first firm step towards the singularity approximately 400,000 years ago when man first learned to control fire. Be that as it may, any chronicle has to start *somewhere*, and, in the author's view, having it start right before Sam Altman definitively wrote (in January 2025) that "we are past the event horizon; the takeoff has started" is as good a place as any. 
 
