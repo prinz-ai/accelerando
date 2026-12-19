@@ -148,6 +148,8 @@ In the same article, Sam Altman is quoted as believing that OpenAI will have an 
 
 ***September 26***:  The China Ministry of Foreign Affairs [announces](https://www.fmprc.gov.cn/eng/xw/zyxw/202609/t20260926_12031663.html) that Xi Jinping and Donald Trump reached agreement on various matters during Xi Jinping's visit to the United States, including on establishment of a China-U.S. AI Dialogue "to exchange views on risks and benefits related to AI" and a bilateral communication channel for AI incidents.
 
+***September 29***: The White House signs the voluntary [Accord on Superintelligence](https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence) with OpenAI, Anthropic, SpaceXAI, NVIDIA, Meta and Google, which states that each company training and deploying frontier models should implement robust internal controls, empower an internal team to ensure all controls are operating as intended and that any issues are remediated, partner with an independent external auditor to carry out independent assessments as to these controls, and designate an independent board committee to oversee these controls and evaluations.[^12] 
+
 ***October 6***:  OpenAI [publishes](https://openai.com/index/sharing-ai-progress-in-mathematics/) solutions to several hundred open math problems, all achieved by the same internal model that had produced the Navier-Stokes solution.  A number of these results [appear to involve genuine creativity](https://x.com/deredleritt3r/status/2107831395976430032) on the part of the model.
 
 ***October 21***:  Cyberattacks are clearly occurring with increased frequency; open-source models are likely at least partly to blame.
@@ -180,7 +182,11 @@ In the same article, Sam Altman is quoted as believing that OpenAI will have an 
 
 ***December 10***:  Anthropic [confirms](https://x.com/AnthropicAI/status/2131186019987063040) that, while it still has not fully automated AI R&D, it has "started to see some cases where models develop an improvement on their own from start to finish that's good enough to be used directly in production... What fully autonomous contributions we do observe are still not a large contributor to overall AI progress."
 
-***December 7-12***:  Levent Alpöge [posts](https://x.com/__alpoge__/status/2130080183470411888) on X that he has solved a number of significant open math problems, including the extended Riemann hypothesis, ABC and a number of others.  A few days later, OpenAI [posts proofs of most of these problems](https://x.com/AcerFur/status/2131805590796075321), plus Schanuel's conjecture.  Abhishek Saha [posts](https://x.com/ObhishekSaha/status/2132028542888071474) that the OpenAI proof of the extended Riemann hypothesis "reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics. And unlike Levent's proof, this one seems to have actually built an entirely new and rather alien mathematical theory to get there". 
+***December 7-12***:  Levent Alpöge [posts](https://x.com/__alpoge__/status/2130080183470411888) on X that he has solved a number of significant open math problems, including the extended Riemann hypothesis, ABC and a number of others.  A few days later, OpenAI [posts proofs of most of these problems](https://x.com/AcerFur/status/2131805590796075321), plus Schanuel's conjecture.  Abhishek Saha [posts](https://x.com/ObhishekSaha/status/2132028542888071474) that the OpenAI proof of the extended Riemann hypothesis "reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics. And unlike Levent's proof, this one seems to have actually built an entirely new and rather alien mathematical theory to get there".
+
+***December 14***:  OpenAI launches [Skydive](https://openai.com/index/meet-skydive/), the world's first real-time computer use model.
+
+***December 18***:  Anthropic [announces](https://www.anthropic.com/news/expanding-safeguards-ai-research) that it will block work on LLM pretraining, tokenizers, model architectures, optimizers and scaling in all future publicly released models.
 
 [^1]: This chronicle starts in early 2025 with Anthropic's and OpenAI's releases of the first agentic coding models. The reader is well within his right to ask the author why this particular point was the one chosen as the threshold for crossing the event horizon. Would it not have been better to choose OpenAI's release of the first reasoning model (September 2024) as the threshold? Or perhaps the release of GPT-4? The release of GPT-3.5? Some even earlier ML milestone? The author agrees with this criticism and posits that, indeed, it is possible that mankind took its first firm step towards the singularity approximately 400,000 years ago when man first learned to control fire. Be that as it may, any chronicle has to start *somewhere*, and, in the author's view, having it start right before Sam Altman definitively wrote (in January 2025) that "we are past the event horizon; the takeoff has started" is as good a place as any. 
 
@@ -203,3 +209,5 @@ In the same article, Sam Altman is quoted as believing that OpenAI will have an 
 [^10]: This frontier training run [resumes](https://openai.com/index/path-to-astra/) on August 28, 2026.
 
 [^11]: This model is later released as GPT-6.2 Astra.
+
+[^12]: In December 2026, Amazon and Microsoft [join](https://thehill.com/policy/technology/6287907-amazon-microsoft-sign-white-house-ai-accord/) the Accord.
