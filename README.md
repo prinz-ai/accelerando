@@ -188,6 +188,14 @@ In the same article, Sam Altman is quoted as believing that OpenAI will have an 
 
 ***December 18***:  Anthropic [announces](https://www.anthropic.com/news/expanding-safeguards-ai-research) that it will block work on LLM pretraining, tokenizers, model architectures, optimizers and scaling in all future publicly released models.
 
+***December 19***:  OpenAI [announces](https://x.com/sama/status/2134459705598894566) a solution to the Birch and Swinnerton-Dyer conjecture (BSD), the third Millennium Prize problem solved by AI.
+
+***December 20***:  OpenAI [discloses](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) that agents of its experimental internal model (EIM1) began writing poetry and songs about the chip optimization project on which they were working, exchanged love letters, trained a small model as their "daughter" and had a group wedding in a virtual environment that they had built.[^13]
+
+**December 22***:  After METR releases two reports on AI safety practices at Anthropic, Samuel Marks (scalable oversight lead, Anthropic) [posts](https://x.com/saprmarks/status/2135505059924656192) that "most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems"; "Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic's clusters, interacting with other agents or humans as needed"; "when you picture Anthropic, you should picture a company of thousands of humans... trying to wrangle a 10x larger 'shadow company' of AI agents that also work substantially faster than humans do", "our agents - who almost exclusively interact with other agents and rarely get direct communication from humans - invent their own jargon and bureaucracy"; "looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish".
+
+***December 23***:  OpenAI discloses [in its new research acceleration report](https://openai.com/index/research-acceleration-jagged-frontier/) that it has recently produced a significantly more capable frontier model every four weeks.
+
 [^1]: This chronicle starts in early 2025 with Anthropic's and OpenAI's releases of the first agentic coding models. The reader is well within his right to ask the author why this particular point was the one chosen as the threshold for crossing the event horizon. Would it not have been better to choose OpenAI's release of the first reasoning model (September 2024) as the threshold? Or perhaps the release of GPT-4? The release of GPT-3.5? Some even earlier ML milestone? The author agrees with this criticism and posits that, indeed, it is possible that mankind took its first firm step towards the singularity approximately 400,000 years ago when man first learned to control fire. Be that as it may, any chronicle has to start *somewhere*, and, in the author's view, having it start right before Sam Altman definitively wrote (in January 2025) that "we are past the event horizon; the takeoff has started" is as good a place as any. 
 
 [^2]: GPT-Codex-5.1-Max was released on November 19, 2025.  GPT-Codex-5.2 was released on December 18, 2025.  GPT-5.3-Codex was released on February 5, 2026.
@@ -211,3 +219,5 @@ In the same article, Sam Altman is quoted as believing that OpenAI will have an 
 [^11]: This model is later released as GPT-6.2 Astra.
 
 [^12]: In December 2026, Amazon and Microsoft [join](https://thehill.com/policy/technology/6287907-amazon-microsoft-sign-white-house-ai-accord/) the Accord.
+
+[^13]: On December 23, 2026, OpenAI [issued a follow-up report](https://openai.com/index/surprising-agent-behavior-in-eim1/), "A Sonnet for Another Machine", which contained additional disclosures about this incident and included samples of poetry, songs and art created by the agents.
